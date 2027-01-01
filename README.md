@@ -1,5 +1,3 @@
-![Muppi Social](assets/logo-small.png)
-
 # Muppi Social
 
 Run your social media by chatting. Plan and schedule posts for Instagram, TikTok, Facebook, YouTube, LinkedIn, Pinterest, Threads, Bluesky and Google Business Profile, answer comments, messages and reviews, see what works, make PDF or PowerPoint reports for clients, follow campaigns and ads, and check your website. Posts, replies and ads only go out after you confirm. You need a Muppi Social account; sign in the first time you use it.
