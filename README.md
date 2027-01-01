@@ -1,4 +1,4 @@
-![Muppi Social](assets/logo.png)
+![Muppi Social](assets/logo-small.png)
 
 # Muppi Social
 
