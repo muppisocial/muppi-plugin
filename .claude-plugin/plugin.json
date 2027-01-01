@@ -18,5 +18,9 @@
     "inbox",
     "reports",
     "marketing"
-  ]
+  ],
+  "repository": "https://github.com/muppisocial/muppi-plugin",
+  "supportUrl": "https://muppi.si/contact",
+  "documentationUrl": "https://muppi.si/docs",
+  "termsOfServiceUrl": "https://muppi.si/terms"
 }
