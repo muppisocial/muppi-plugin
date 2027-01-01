@@ -4,6 +4,20 @@
 
 Run your social media by chatting. Plan and schedule posts for Instagram, TikTok, Facebook, YouTube, LinkedIn, Pinterest, Threads, Bluesky and Google Business Profile, answer comments, messages and reviews, see what works, make PDF or PowerPoint reports for clients, follow campaigns and ads, and check your website. Posts, replies and ads only go out after you confirm. You need a Muppi Social account; sign in the first time you use it.
 
+## What it can do in your name
+
+The Muppi server at `https://muppi.si/mcp` has tools that act on your accounts:
+
+- **Publish:** schedule posts, publish a post now, run lists that publish by themselves, create a Pinterest board.
+- **Send:** reply to comments, private messages and reviews; email a post to someone for approval; email you a report.
+- **Answer by itself once turned on:** Auto Replies and AI Reply write to real people until you turn them off.
+- **Delete:** posts in Muppi (they can be restored; public posts stay online). Autolists, Auto Replies, saved replies, Studio views and campaign dashboards are deleted for good.
+- **Ads, which spend your money:** create a campaign, always paused, and turn ads on or off. The ad network bills your own ad account. The connector takes no payment.
+- **Change access:** make or stop public links to reports, calendars and campaigns; disconnect a network; change the ad account, brand and settings.
+- **Read:** posts, statistics, inbox, team list and, only if you connected them, Dropbox, Google Drive, Gmail and Calendar.
+
+It can't change your password, plan, payment card or team. These tools are marked as actions, so Claude asks for your permission before it uses them unless you chose to always allow them.
+
 ## What you can ask
 
 - "Plan five posts for next week and schedule them at my best times."
