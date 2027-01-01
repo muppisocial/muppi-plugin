@@ -1,6 +1,6 @@
 ---
 name: answer-inbox
-description: Use when the person wants to see, sort or answer comments, messages or reviews.
+description: "Use when the person wants to see, sort or answer comments, messages or reviews."
 ---
 
 # Answer the inbox

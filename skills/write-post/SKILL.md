@@ -1,6 +1,6 @@
 ---
 name: write-post
-description: Use when the person wants one post written, improved, adapted to several networks, or scheduled.
+description: "Use when the person wants one post written, improved, adapted to several networks, or scheduled."
 ---
 
 # Write and schedule one post

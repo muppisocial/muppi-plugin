@@ -1,6 +1,6 @@
 ---
 name: make-smart-page
-description: Use when the person wants a link in bio page, or asks about its visits, clicks or leads.
+description: "Use when the person wants a link in bio page, or asks about its visits, clicks or leads."
 ---
 
 # Make a Smart Page

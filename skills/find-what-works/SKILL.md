@@ -1,6 +1,6 @@
 ---
 name: find-what-works
-description: Use when the person asks why numbers went up or down, what works best, or what to post more of.
+description: "Use when the person asks why numbers went up or down, what works best, or what to post more of."
 ---
 
 # Find out what works

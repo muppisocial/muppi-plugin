@@ -1,6 +1,6 @@
 ---
 name: check-website
-description: Use when the person asks about their website's speed, Google or AI search, security, or what to fix first.
+description: "Use when the person asks about their website's speed, Google or AI search, security, or what to fix first."
 ---
 
 # Check the website

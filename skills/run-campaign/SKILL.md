@@ -1,6 +1,6 @@
 ---
 name: run-campaign
-description: Use when the person launches or follows a campaign, offer, event or product across networks.
+description: "Use when the person launches or follows a campaign, offer, event or product across networks."
 ---
 
 # Run and follow a campaign

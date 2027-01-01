@@ -1,6 +1,6 @@
 ---
 name: follow-trends
-description: Use when the person wants to follow an Instagram hashtag, see what is trending or find ideas from winning posts.
+description: "Use when the person wants to follow an Instagram hashtag, see what is trending or find ideas from winning posts."
 ---
 
 # Follow trends

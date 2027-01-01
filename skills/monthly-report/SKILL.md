@@ -1,6 +1,6 @@
 ---
 name: monthly-report
-description: Use when the person wants a report: a PDF, a PowerPoint, a link for a client, or a summary of a month.
+description: "Use when the person wants a report: a PDF, a PowerPoint, a link for a client, or a summary of a month."
 ---
 
 # Make a client report

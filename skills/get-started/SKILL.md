@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Use right after Muppi Social is installed, or when the person asks what Muppi can do or how to start.
+description: "Use right after Muppi Social is installed, or when the person asks what Muppi can do or how to start."
 ---
 
 # Get started with Muppi Social

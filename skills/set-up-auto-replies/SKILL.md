@@ -1,6 +1,6 @@
 ---
 name: set-up-auto-replies
-description: Use when the person wants comments turned into private messages, or automatic answers to comments and messages.
+description: "Use when the person wants comments turned into private messages, or automatic answers to comments and messages."
 ---
 
 # Set up Auto Replies

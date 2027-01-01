@@ -1,6 +1,6 @@
 ---
 name: grow-with-partner
-description: Use when the person asks about Muppi Partner: links, coupon codes, sign-ups or earnings.
+description: "Use when the person asks about Muppi Partner: links, coupon codes, sign-ups or earnings."
 ---
 
 # Grow with Muppi Partner

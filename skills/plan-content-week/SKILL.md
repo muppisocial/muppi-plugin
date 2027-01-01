@@ -1,6 +1,6 @@
 ---
 name: plan-content-week
-description: Use when the person wants a content plan or calendar: a week or month of posts, post ideas, or a batch of posts scheduled at once.
+description: "Use when the person wants a content plan or calendar: a week or month of posts, post ideas, or a batch of posts scheduled at once."
 ---
 
 # Plan a week of posts
