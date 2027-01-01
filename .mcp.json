@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "muppi-social": {
+      "type": "http",
+      "url": "https://muppi.si/mcp"
+    }
+  }
+}
